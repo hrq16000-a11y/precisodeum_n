@@ -45,3 +45,7 @@
 ## 7. Perfil local — hrq16000-a11y/precisodeum_n
 
 Portal de indicação e descoberta: aplicar modalidade e evidência somente ao tipo de solicitação de serviço pertinente; não bloquear busca, inscrições, suporte de cadastro ou pedidos sem natureza técnica. Não converter tarifa de contato/indicação em cobrança de atendimento remoto, nem intermediar pagamento do prestador. R$ 69,99 somente se este projeto tiver oferta técnica própria homologada, distinguindo-a das condições do profissional. Preservar catálogo, cobertura nacional, match, consentimento, perfil e contratos de indicação.
+
+## Referências competitivas (29/11/2026)
+
+Consultar [CONTRATO_REFERENCIAS_COMPETITIVAS.md](CONTRATO_REFERENCIAS_COMPETITIVAS.md): EncontreAqui.pt e Zaask como desafios de experiência e eficiência; adotar apenas mecanismos compatíveis com este projeto e com o motor canônico, preservando dados, privacidade e regras comerciais. Não importar modelos de marketplace/monetização, avaliações, pagamentos ou IA sem autorização e evidência. Registro documental, sem ativação de recursos.

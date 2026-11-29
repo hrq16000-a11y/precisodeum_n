@@ -36,3 +36,7 @@ Diretrizes incrementais de referência visual e qualidade. Antes de editar códi
 ## Contrato de SEO, descoberta por IA e inteligência comercial — Rodadas 21–30 (28/11/2026)
 
 - Norma permanente: [docs/CONTRATO_SEO_CONHECIMENTO_IA.md](docs/CONTRATO_SEO_CONHECIMENTO_IA.md). Executar em micro-rodadas, começando por imagens sociais/metadata; depois Schema.org com auditoria, SEO técnico, conhecimento, preços reais, recomendações, simulador, analytics, autoridade temática e consolidação. Respeitar a aderência local, privacidade, dados reais, gates atuais e autorização específica de custos. Documentação não equivale a alteração funcional, merge, deploy, indexação ou recomendação por IA.
+
+## Referências competitivas permanentes — EncontreAqui.pt e Zaask (29/11/2026)
+
+- Contrato: [docs/CONTRATO_REFERENCIAS_COMPETITIVAS.md](docs/CONTRATO_REFERENCIAS_COMPETITIVAS.md). Incorporar o conceito de descoberta, orientação, conversão e confiança; superar as referências com solução autoral, evidência e critérios mensuráveis. Não inferir que este fork é a produção canônica. Não iniciar reformulação, implementação, importação, sincronização visual ou deploy com esta documentação. Reaproveitar os motores e contratos locais. Esta norma documental não autoriza implementação, cobrança, fluxo externo, deploy ou fila Lovable.
