@@ -10,14 +10,7 @@ import SponsorAd from '@/components/SponsorAd';
 import { Button } from '@/components/ui/button';
 import PwaFooterInstall from '@/components/PwaFooterInstall';
 
-const ecosystemLinks = [
-  { name: 'Mestre dos Serviços', url: 'https://mestredosservicos.com.br' },
-  { name: 'Encontre um Técnico', url: 'https://www.encontreumtecnico.com' },
-  { name: 'Preciso de um Técnico', url: 'https://www.precisodeumtecnico.com' },
-  { name: 'Encontre um Profissional', url: 'https://www.encontreumprofissional.com.br' },
-  { name: 'Preciso de um Profissional', url: 'https://www.precisodeumprofissional.com.br' },
-  { name: 'TamoNaWeb', url: 'https://www.TamoNaWeb.com.br' },
-];
+import { ecosystemLinks } from '@/lib/ecosystem-links';
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
